@@ -1,0 +1,167 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin",
+      "email": "admin@gmail.com",
+      "password": "12345"
+    },
+    {
+      "name": "kaleem",
+      "email": "kaleemaqther@gmail.com",
+      "password": "admin123",
+      "id": "xuLgbEJauW8"
+    },
+    {
+      "name": "aqther",
+      "email": "kaleemaqther@gmail.com",
+      "password": "admin123",
+      "id": "5ap00ClfCOo"
+    }
+  ],
+  "properties": [
+    {
+      "id": "1",
+      "title": "Boys Hostel",
+      "type": "Hostel",
+      "location": "Chittoor",
+      "price": "4500",
+      "owner": "Rahman",
+      "phone": "9876543210",
+      "image": "https://img.staticmb.com/mbphoto/pg/grd2/cropped_images/2022/Sep/30/Photo_h400_w540/GR2-320519-1508559_400_540.jpg",
+      "description": "Fully furnished hostel with WiFi and food facility.",
+      "facilities": [
+        "WiFi",
+        "Food",
+        "Laundry",
+        "Parking"
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Single Room",
+      "type": "Room",
+      "location": "Tirupati",
+      "price": 3500,
+      "owner": "Ahmed",
+      "phone": "9876543211",
+      "image": "https://tse2.mm.bing.net/th/id/OIP.uqYdWZaNk6MpYNTcUCUMZAHaEK?cb=thfc1falcon2&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "description": "Single room suitable for students.",
+      "facilities": [
+        "Water",
+        "Fan",
+        "Parking"
+      ]
+    },
+    {
+      "id": "3",
+      "title": "2BHK House",
+      "type": "House",
+      "location": "Bangalore",
+      "price": 12000,
+      "owner": "Khan",
+      "phone": "9876543212",
+      "image": "https://tse1.mm.bing.net/th/id/OIP.qlaKakkIu-LmcpSohDBu4gHaFP?cb=thfc1falcon2&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "description": "Independent 2BHK family house.",
+      "facilities": [
+        "Parking",
+        "Security",
+        "Water"
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Luxury PG",
+      "type": "PG",
+      "location": "Bangalore",
+      "price": 6500,
+      "owner": "Reddy",
+      "phone": "9876543214",
+      "image": "https://tse4.mm.bing.net/th/id/OIP.1dimExrgAKNbsNUHCQgpEwHaE7?cb=thfc1falcon2&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "description": "Premium PG near IT companies.",
+      "facilities": [
+        "WiFi",
+        "AC",
+        "Food",
+        "Parking"
+      ]
+    },
+    {
+      "id": "6",
+      "title": "1BHK House",
+      "type": "House",
+      "location": "Chennai",
+      "price": 9000,
+      "owner": "Kumar",
+      "phone": "9876543215",
+      "image": "https://chiedesign.in/wp-content/uploads/2022/05/Luxury-Interior-Design-Living-Room.jpg",
+      "description": "Affordable 1BHK for small families.",
+      "facilities": [
+        "Parking",
+        "Water",
+        "Security"
+      ]
+    },
+    {
+      "id": "7",
+      "title": "Bachelor Room",
+      "type": "Room",
+      "location": "Tirupati",
+      "price": 10000,
+      "owner": "Basha",
+      "phone": "9876543216",
+      "image": "https://assets.architecturaldigest.in/photos/6351231e9529c6b8e8846cd6/16:9/w_2560%2Cc_limit/5%2520beautiful%2520Chennai%2520homes%2520that%2520blend%2520modernity%2520and%2520traditional%2520Indian%2520design.jpg",
+      "description": "Single room suitable for bachelors.",
+      "facilities": [
+        "Fan",
+        "Water",
+        "Parking"
+      ]
+    },
+    {
+      "id": "8",
+      "title": "3BHK Villa",
+      "type": "House",
+      "location": "Hyderabad",
+      "price": 35000,
+      "owner": "Prasad",
+      "phone": "9876543217",
+      "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750",
+      "description": "Luxury villa with garden and parking.",
+      "facilities": [
+        "Garden",
+        "Parking",
+        "Security",
+        "Water"
+      ]
+    },
+    {
+      "id": "9",
+      "title": "ROYAL APARTMENTS",
+      "type": "House",
+      "location": "Chittoor",
+      "price": 15000,
+      "owner": "Rafi",
+      "phone": "9876543218",
+      "image": "https://images.unsplash.com/photo-1484154218962-a197022b5858",
+      "description": "Budget PG for engineering students.",
+      "facilities": [
+        "WiFi",
+        "Food",
+        "Study Room"
+      ]
+    },
+    {
+      "title": "Sri Ram venchure",
+      "type": "House",
+      "location": "DHARMVARAM",
+      "price": "8000",
+      "owner": "KALEEM",
+      "phone": "9618157616",
+      "image": "https://tse1.mm.bing.net/th/id/OIP.kwc30lLMaa8fI8lCH135wgHaEx?cb=thfc1falcon2&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "description": "fully functured well secured colony.",
+      "facilities": [],
+      "id": "rzniovReLfc"
+    }
+  ]
+}
